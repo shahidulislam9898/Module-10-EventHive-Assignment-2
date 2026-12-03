@@ -9,7 +9,7 @@ app.use(express.urlencoded({ extended: true }));
 
 //create a route
 app.get("/", (req, res) => {
-  res.send(`Hello Response `);
+  res.send(`Hello Response fro express server from: app.ts `);
 });
 
 export default app;
